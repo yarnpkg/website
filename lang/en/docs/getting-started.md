@@ -1,4 +1,4 @@
----
+-getting-started.md
 id: docs_getting_started
 guide: docs_getting_started
 layout: guide
